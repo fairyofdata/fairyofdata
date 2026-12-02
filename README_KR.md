@@ -22,9 +22,9 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 각 프로젝트의 설명·수치·그림은 [포트폴리오 사이트](https://fairyofdata.web.app/?lang=ko)에 있습니다.
 
-- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · [웹앱 분석 결과 화면 보기](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ 결과 화면](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   2026.05 – · 개인 개발
-- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 광운대 산학연계 SW 프로젝트전 우수상 (2위) · 🏆 2024년도 졸업전시회 우수상 (2위) · [논문 페이지 보기 (Computational Economics, Springer)](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 광운대 우수상 (2위) ×2 · [📄 논문](https://doi.org/10.1007/s10614-026-11413-9)  
   2023.11 – 2025.03 · 3인 팀
 - **[한국어 화자를 위한 일본어 작문 코치](https://github.com/fairyofdata/PragmaticsKR2JP)** · *개발 중*  
   2026.09 – · 개인 개발

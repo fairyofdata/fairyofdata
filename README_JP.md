@@ -22,9 +22,9 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 各プロジェクトの説明・数値・図は[ポートフォリオサイト](https://fairyofdata.web.app/)にあります。
 
-- **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)** · [Webアプリの分析結果画面を見る](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+- **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ 結果画面](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   2026.05 – ・ 個人開発
-- **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 光云大学 産学連携SWプロジェクト展 優秀賞（2位） · 🏆 2024年度 卒業展示会 優秀賞（2位） · [論文ページを見る（Computational Economics, Springer）](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 光云大学 優秀賞（2位）×2 · [📄 論文](https://doi.org/10.1007/s10614-026-11413-9)  
   2023.11 – 2025.03 ・ チーム3名
 - **[韓国語話者のための日本語作文コーチ](https://github.com/fairyofdata/PragmaticsKR2JP)** · *開発中*  
   2026.09 – ・ 個人開発

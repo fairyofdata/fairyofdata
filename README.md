@@ -22,9 +22,9 @@ AI has come close to everyday life. The engineering I pursue is making it someth
 
 Descriptions, figures and results for each project are on the [portfolio site](https://fairyofdata.web.app/?lang=en).
 
-- **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · [View the web app's result screen](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+- **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ Result screen](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   May 2026 – · Solo
-- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 Excellence Award (2nd), Kwangwoon Univ. industry–academia SW exhibition · 🏆 Excellence Award (2nd), 2024 graduation exhibition · [View the paper (Computational Economics, Springer)](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 Excellence Award (2nd) ×2, Kwangwoon Univ. · [📄 Paper](https://doi.org/10.1007/s10614-026-11413-9)  
   Nov 2023 – Mar 2025 · Team of 3
 - **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)** · *In progress*  
   Sep 2026 – · Solo
