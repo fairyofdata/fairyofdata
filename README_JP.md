@@ -106,15 +106,15 @@ ESGを重視する投資家には、読みきれないほどの企業ニュー�
 
 **学歴**
 
-- 光云大学 — データサイエンス専攻・工学士（副専攻：国際貿易） (2019 – 2026)
-- 誠信女子大学 — 非学位課程 ─ 人工知能 (2024)
-- 韓国外国語大学 — 非学位課程 ─ 自然言語処理 (2023)
+- [光云大学](https://ic.kw.ac.kr:501/program/process.php) — データサイエンス専攻・工学士（副専攻：国際貿易） (2019 – 2026)
+- [誠信女子大学](https://m.dhnews.co.kr/news/view/1065594826213812) — 非学位課程 ─ 人工知能 (2024)
+- [韓国外国語大学](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — 非学位課程 ─ 自然言語処理 (2023)
 
 **修了・資格**
 
-- データサイエンスアカデミー（SCIT Master） — 韓国貿易協会（KITA） (2025)
-- データインテリジェンス課程（LG Aimers） — LG AI Research (2024)
-- データサイエンス／エンジニアリング（K-Digital） — Multicampus (2022)
+- [データサイエンスアカデミー（SCIT Master）](https://newtradecampus.kita.net/page/user_job_CloudIT_courseguide_outline) — 韓国貿易協会（KITA） (2025)
+- [データインテリジェンス課程（LG Aimers）](https://lgresearch.ai/news/view?seq=488) — LG AI Research (2024)
+- [データサイエンス／エンジニアリング（K-Digital）](https://www.multicampus.com/em/enrolment/courseDetai?p_menu=NzUjU1VC&p_gubun=Qw==&corsCd=FA00NM) — Multicampus (2022)
 
 **受賞**
 

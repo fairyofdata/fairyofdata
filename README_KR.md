@@ -106,15 +106,15 @@ ESG를 중시하는 투자자에게는 다 읽기 어려울 만큼 많은 기업
 
 **학력**
 
-- 광운대학교 — 데이터사이언스 전공 공학사 (부전공: 국제무역) (2019 – 2026)
-- 성신여자대학교 — 비학위 과정 ─ 인공지능 (2024)
-- 한국외국어대학교 — 비학위 과정 ─ 자연어처리 (2023)
+- [광운대학교](https://ic.kw.ac.kr:501/program/process.php) — 데이터사이언스 전공 공학사 (부전공: 국제무역) (2019 – 2026)
+- [성신여자대학교](https://m.dhnews.co.kr/news/view/1065594826213812) — 비학위 과정 ─ 인공지능 (2024)
+- [한국외국어대학교](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — 비학위 과정 ─ 자연어처리 (2023)
 
 **수료·자격**
 
-- 데이터 사이언스 아카데미 (SCIT Master) — 한국무역협회(KITA) (2025)
-- 데이터 인텔리전스 과정 (LG Aimers) — LG AI Research (2024)
-- 데이터 사이언스/엔지니어링 (K-Digital) — Multicampus (2022)
+- [데이터 사이언스 아카데미 (SCIT Master)](https://newtradecampus.kita.net/page/user_job_CloudIT_courseguide_outline) — 한국무역협회(KITA) (2025)
+- [데이터 인텔리전스 과정 (LG Aimers)](https://lgresearch.ai/news/view?seq=488) — LG AI Research (2024)
+- [데이터 사이언스/엔지니어링 (K-Digital)](https://www.multicampus.com/em/enrolment/courseDetai?p_menu=NzUjU1VC&p_gubun=Qw==&corsCd=FA00NM) — Multicampus (2022)
 
 **수상**
 

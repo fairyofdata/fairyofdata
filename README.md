@@ -106,15 +106,15 @@ Investors who want ESG exposure face more corporate news than they can read. Thi
 
 **Education**
 
-- Kwangwoon University — Bachelor's degree, Data Science (minor: Korea–Japan International Trade) (2019 – 2026)
-- Sungshin Women's University — Non-degree — Artificial Intelligence (2024)
-- Hankuk University of Foreign Studies — Non-degree — Natural Language Processing (2023)
+- [Kwangwoon University](https://ic.kw.ac.kr:501/program/process.php) — Bachelor's degree, Data Science (minor: Korea–Japan International Trade) (2019 – 2026)
+- [Sungshin Women's University](https://m.dhnews.co.kr/news/view/1065594826213812) — Non-degree — Artificial Intelligence (2024)
+- [Hankuk University of Foreign Studies](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — Non-degree — Natural Language Processing (2023)
 
 **Certifications**
 
-- Data Science Academy (SCIT Master) — Korea International Trade Association (KITA) (2025)
-- Data Intelligence Course (LG Aimers) — LG AI Research (2024)
-- Data Science / Engineering (K-Digital) — Multicampus (2022)
+- [Data Science Academy (SCIT Master)](https://newtradecampus.kita.net/page/user_job_CloudIT_courseguide_outline) — Korea International Trade Association (KITA) (2025)
+- [Data Intelligence Course (LG Aimers)](https://lgresearch.ai/news/view?seq=488) — LG AI Research (2024)
+- [Data Science / Engineering (K-Digital)](https://www.multicampus.com/em/enrolment/courseDetai?p_menu=NzUjU1VC&p_gubun=Qw==&corsCd=FA00NM) — Multicampus (2022)
 
 **Awards**
 
