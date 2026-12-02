@@ -47,6 +47,8 @@ Descriptions, figures and results for each project are on the [portfolio site](h
   Nov 2026 – · Solo · Used by the CI of 14 public and private repositories
 - **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
   Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
+- **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**  
+  Nov 2026 – · Solo · Design stage (implementation not started)
 
 ---
 
