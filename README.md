@@ -50,7 +50,7 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 - **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
   Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
 - **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**  
-  Oct 2026 – · Solo · Designed to learn from one player's play and edits with no external chart corpus; game, rule-based generator and editor work
+  Oct 2026 – · Solo · Game and editor work; model next
 - **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**  
   Nov 2026 – · Solo · Design stage (implementation not started)
 
