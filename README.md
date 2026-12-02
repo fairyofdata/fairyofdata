@@ -30,6 +30,8 @@ Descriptions, figures and results for each project are on the [portfolio site](h
   Sep 2026 – · Solo
 - **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)** · *In progress*  
   Sep 2026 – · Solo
+- **[A local speech synthesis and recognition server that agents call as tools](https://github.com/fairyofdata/Harmonia)** · *In progress*  
+  Oct 2026 – · Solo
 - **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   Jul – Sep 2025 · Team of 6
 - **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**  
@@ -43,8 +45,6 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 - **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
   Nov 2026 – · Solo · Used by the CI of 14 public and private repositories
-- **[Local text-to-speech and speech-to-text server (OpenAI-compatible HTTP and MCP)](https://github.com/fairyofdata/Harmonia)**  
-  Oct 2026 – · Solo · Three TTS engines and Whisper STT, no cloud calls
 - **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
   Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
 

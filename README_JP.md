@@ -30,6 +30,8 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
   2026.09 – ・ 個人開発
 - **[クラウドLLMに渡す前に文書を判定する、ローカルの仮名化ゲート](https://github.com/fairyofdata/Prudentia)** · *開発中*  
   2026.09 – ・ 個人開発
+- **[エージェントがツールとして呼ぶ、ローカルの音声合成・認識サーバー](https://github.com/fairyofdata/Harmonia)** · *開発中*  
+  2026.10 – ・ 個人開発
 - **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   2025.07 – 2025.09 ・ チーム6名
 - **[日韓の報道を比較し、中立的な記事にまとめる](https://github.com/fairyofdata/Neutralize4KRJP)**  
@@ -43,8 +45,6 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 - **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**  
   2026.11 – ・ 個人開発 ・ 公開・非公開リポジトリ14件のCIが利用
-- **[ローカルで動く音声合成・音声認識サーバー（OpenAI互換HTTP・MCP）](https://github.com/fairyofdata/Harmonia)**  
-  2026.10 – ・ 個人開発 ・ TTS 3種・Whisper STT、クラウド呼び出しなし
 - **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
   2026.11 – ・ 個人開発 ・ 合成データで端から端まで動く骨格の段階
 

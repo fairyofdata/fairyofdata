@@ -30,6 +30,8 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
   2026.09 – · 개인 개발
 - **[클라우드 LLM에 넘기기 전에 문서를 판정하는 로컬 가명화 관문](https://github.com/fairyofdata/Prudentia)** · *개발 중*  
   2026.09 – · 개인 개발
+- **[에이전트가 도구로 부르는 로컬 음성 합성·인식 서버](https://github.com/fairyofdata/Harmonia)** · *개발 중*  
+  2026.10 – · 개인 개발
 - **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   2025.07 – 2025.09 · 6인 팀
 - **[일본·한국 보도를 비교해 중립적인 기사로 정리](https://github.com/fairyofdata/Neutralize4KRJP)**  
@@ -43,8 +45,6 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 - **[레포 공용 CI 워크플로와 공개 저장소 위생 검사](https://github.com/fairyofdata/Concordia)**  
   2026.11 – · 개인 개발 · 공개·비공개 레포 14곳의 CI가 사용
-- **[로컬에서 도는 음성 합성·인식 서버 (OpenAI 호환 HTTP·MCP)](https://github.com/fairyofdata/Harmonia)**  
-  2026.10 – · 개인 개발 · TTS 3종·Whisper STT, 클라우드 호출 없음
 - **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
   2026.11 – · 개인 개발 · 합성 데이터로 처음부터 끝까지 도는 골격 단계
 
