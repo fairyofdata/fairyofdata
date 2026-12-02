@@ -46,13 +46,13 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 - **[A local speech synthesis and recognition server that agents call as tools](https://github.com/fairyofdata/Harmonia)**  
   Oct 2026 – · Solo
 - **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
-  Nov 2026 – · Solo · Used by the CI of 14 public and private repositories
+  Nov 2026 – · Solo
 - **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
-  Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
+  Nov 2026 – · Solo
 - **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**  
-  Oct 2026 – · Solo · Game and editor work; model next
+  Oct 2026 – · Solo
 - **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**  
-  Nov 2026 – · Solo · Design stage (implementation not started)
+  Nov 2026 – · Solo
 
 ---
 
