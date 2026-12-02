@@ -41,10 +41,12 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 ### Other work in progress
 
-- **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
-  Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
 - **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
   Nov 2026 – · Solo · Used by the CI of 14 public and private repositories
+- **[Local text-to-speech and speech-to-text server (OpenAI-compatible HTTP and MCP)](https://github.com/fairyofdata/Harmonia)**  
+  Oct 2026 – · Solo · Three TTS engines and Whisper STT, no cloud calls
+- **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
+  Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
 
 ---
 

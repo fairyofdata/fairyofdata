@@ -41,10 +41,12 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 ### その他の進行中の作業
 
-- **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
-  2026.11 – ・ 個人開発 ・ 合成データで端から端まで動く骨格の段階
 - **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**  
   2026.11 – ・ 個人開発 ・ 公開・非公開リポジトリ14件のCIが利用
+- **[ローカルで動く音声合成・音声認識サーバー（OpenAI互換HTTP・MCP）](https://github.com/fairyofdata/Harmonia)**  
+  2026.10 – ・ 個人開発 ・ TTS 3種・Whisper STT、クラウド呼び出しなし
+- **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
+  2026.11 – ・ 個人開発 ・ 合成データで端から端まで動く骨格の段階
 
 ---
 

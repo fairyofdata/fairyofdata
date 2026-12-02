@@ -41,10 +41,12 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 ### 그 밖에 진행 중인 작업
 
-- **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
-  2026.11 – · 개인 개발 · 합성 데이터로 처음부터 끝까지 도는 골격 단계
 - **[레포 공용 CI 워크플로와 공개 저장소 위생 검사](https://github.com/fairyofdata/Concordia)**  
   2026.11 – · 개인 개발 · 공개·비공개 레포 14곳의 CI가 사용
+- **[로컬에서 도는 음성 합성·인식 서버 (OpenAI 호환 HTTP·MCP)](https://github.com/fairyofdata/Harmonia)**  
+  2026.10 – · 개인 개발 · TTS 3종·Whisper STT, 클라우드 호출 없음
+- **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
+  2026.11 – · 개인 개발 · 합성 데이터로 처음부터 끝까지 도는 골격 단계
 
 ---
 
