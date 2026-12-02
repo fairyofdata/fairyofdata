@@ -22,16 +22,12 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 각 프로젝트의 설명·수치·그림은 [포트폴리오 사이트](https://fairyofdata.web.app/?lang=ko)에 있습니다.
 
-- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ 결과 화면](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+### 완료
+
+- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · *개선 중* · [🖼️ 결과 화면](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   2026.05 – · 개인 개발
 - **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)** · [📄 논문](https://doi.org/10.1007/s10614-026-11413-9)  
   2023.11 – 2025.03 · 3인 팀
-- **[한국어 화자를 위한 일본어 작문 코치](https://github.com/fairyofdata/PragmaticsKR2JP)** · *개발 중*  
-  2026.09 – · 개인 개발
-- **[클라우드 LLM에 넘기기 전에 문서를 판정하는 로컬 가명화 관문](https://github.com/fairyofdata/Prudentia)** · *개발 중*  
-  2026.09 – · 개인 개발
-- **[에이전트가 도구로 부르는 로컬 음성 합성·인식 서버](https://github.com/fairyofdata/Harmonia)** · *개발 중*  
-  2026.10 – · 개인 개발
 - **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   2025.07 – 2025.09 · 6인 팀
 - **[일본·한국 보도를 비교해 중립적인 기사로 정리](https://github.com/fairyofdata/Neutralize4KRJP)**  
@@ -41,12 +37,20 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 - **[우회 비속어 탐지](https://github.com/fairyofdata/SepticFilterNLP)**  
   2022 · 6인 팀
 
-### 그 밖에 진행 중인 작업
+### 진행 중
 
+- **[한국어 화자를 위한 일본어 작문 코치](https://github.com/fairyofdata/PragmaticsKR2JP)**  
+  2026.09 – · 개인 개발
+- **[클라우드 LLM에 넘기기 전에 문서를 판정하는 로컬 가명화 관문](https://github.com/fairyofdata/Prudentia)**  
+  2026.09 – · 개인 개발
+- **[에이전트가 도구로 부르는 로컬 음성 합성·인식 서버](https://github.com/fairyofdata/Harmonia)**  
+  2026.10 – · 개인 개발
 - **[레포 공용 CI 워크플로와 공개 저장소 위생 검사](https://github.com/fairyofdata/Concordia)**  
   2026.11 – · 개인 개발 · 공개·비공개 레포 14곳의 CI가 사용
 - **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
   2026.11 – · 개인 개발 · 합성 데이터로 처음부터 끝까지 도는 골격 단계
+- **[채보 생성을 오디오 특징 시퀀스 조건의 토큰 생성으로 다루는 리듬게임](https://github.com/fairyofdata/RhythmNN)**  
+  2026.10 – · 개인 개발 · 외부 채보 없이 한 사람의 플레이·수정으로 학습하는 설계, 게임·규칙 생성·에디터는 동작
 - **[소리를 지키는 일본어↔한국어 가사 번안 도구](https://github.com/fairyofdata/Lyrics4JPKR)**  
   2026.11 – · 개인 개발 · 설계 단계(구현 전)
 
