@@ -24,20 +24,27 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 - **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ Result screen](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   May 2026 – · Solo
-- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 Excellence Award (2nd) ×2, Kwangwoon Univ. · [📄 Paper](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)** · [📄 Paper](https://doi.org/10.1007/s10614-026-11413-9)  
   Nov 2023 – Mar 2025 · Team of 3
 - **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)** · *In progress*  
   Sep 2026 – · Solo
 - **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)** · *In progress*  
   Sep 2026 – · Solo
-- **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)** · 🏆 2nd place, KITA SCIT course presentation  
+- **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   Jul – Sep 2025 · Team of 6
 - **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**  
   Oct – Nov 2024 · Solo
-- **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)** · 🏆 Grand Prize (1st), Korea Internet & Security Agency (KISA)  
+- **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)**  
   2023 · Team of 5
-- **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)** · 🏆 Multicampus Grand Prize (1st)  
+- **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)**  
   2022 · Team of 6
+
+### Other work in progress
+
+- **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
+  Nov 2026 – · Solo · Skeleton checked end to end on synthetic data
+- **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
+  Nov 2026 – · Solo · Used by the CI of 14 public and private repositories
 
 ---
 
@@ -73,11 +80,7 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 **Awards**
 
-- 1st — Cybersecurity AI·Big Data Challenge, Korea Internet & Security Agency (KISA) (2023)
-- 1st — Big Data Problem-Solving Competition, Multicampus (2022)
-- 2nd — SCIT Programme Project Presentation, Korea International Trade Association (KITA) (2025)
-- 2nd — Graduation Exhibition / Industry-Academic SW Project Exhibition, College of AI Convergence, Kwangwoon University (2024)
-
----
-
-<sub>Figures on this page are taken from the project repositories.</sub>
+- 🏆 1st — Cybersecurity AI·Big Data Challenge, Korea Internet & Security Agency (KISA) (2023)
+- 🏆 1st — Big Data Problem-Solving Competition, Multicampus (2022)
+- 🏆 2nd — SCIT Programme Project Presentation, Korea International Trade Association (KITA) (2025)
+- 🏆 2nd — Graduation Exhibition / Industry-Academic SW Project Exhibition, College of AI Convergence, Kwangwoon University (2024)

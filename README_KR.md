@@ -24,20 +24,27 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 - **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ 결과 화면](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   2026.05 – · 개인 개발
-- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 광운대 우수상 (2위) ×2 · [📄 논문](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)** · [📄 논문](https://doi.org/10.1007/s10614-026-11413-9)  
   2023.11 – 2025.03 · 3인 팀
 - **[한국어 화자를 위한 일본어 작문 코치](https://github.com/fairyofdata/PragmaticsKR2JP)** · *개발 중*  
   2026.09 – · 개인 개발
 - **[클라우드 LLM에 넘기기 전에 문서를 판정하는 로컬 가명화 관문](https://github.com/fairyofdata/Prudentia)** · *개발 중*  
   2026.09 – · 개인 개발
-- **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)** · 🏆 한국무역협회(KITA) SCIT 과정 발표 우수상 (2위)  
+- **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   2025.07 – 2025.09 · 6인 팀
 - **[일본·한국 보도를 비교해 중립적인 기사로 정리](https://github.com/fairyofdata/Neutralize4KRJP)**  
   2024.10 – 2024.11 · 개인 개발
-- **[보이스피싱·스미싱 탐지](https://github.com/fairyofdata/AntiPhishingNLP)** · 🏆 한국인터넷진흥원(KISA) 최우수상 (1위)  
+- **[보이스피싱·스미싱 탐지](https://github.com/fairyofdata/AntiPhishingNLP)**  
   2023 · 5인 팀
-- **[우회 비속어 탐지](https://github.com/fairyofdata/SepticFilterNLP)** · 🏆 멀티캠퍼스 최우수상 (1위)  
+- **[우회 비속어 탐지](https://github.com/fairyofdata/SepticFilterNLP)**  
   2022 · 6인 팀
+
+### 그 밖에 진행 중인 작업
+
+- **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
+  2026.11 – · 개인 개발 · 합성 데이터로 처음부터 끝까지 도는 골격 단계
+- **[레포 공용 CI 워크플로와 공개 저장소 위생 검사](https://github.com/fairyofdata/Concordia)**  
+  2026.11 – · 개인 개발 · 공개·비공개 레포 14곳의 CI가 사용
 
 ---
 
@@ -73,11 +80,7 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 **수상**
 
-- 1위 — 사이버보안 AI·빅데이터 챌린지, 한국인터넷진흥원(KISA) (2023)
-- 1위 — 빅데이터 활용 공모전, Multicampus (2022)
-- 2위 — SCIT 과정 프로젝트 발표회, 한국무역협회(KITA) (2025)
-- 2위 — 졸업 전시회 / 산학협력 SW 프로젝트 발표회, 광운대학교 인공지능융합대학 (2024)
-
----
-
-<sub>이 페이지의 수치는 각 프로젝트 저장소를 근거로 합니다.</sub>
+- 🏆 1위 — 사이버보안 AI·빅데이터 챌린지, 한국인터넷진흥원(KISA) (2023)
+- 🏆 1위 — 빅데이터 활용 공모전, Multicampus (2022)
+- 🏆 2위 — SCIT 과정 프로젝트 발표회, 한국무역협회(KITA) (2025)
+- 🏆 2위 — 졸업 전시회 / 산학협력 SW 프로젝트 발표회, 광운대학교 인공지능융합대학 (2024)

@@ -24,20 +24,27 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 - **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)** · [🖼️ 結果画面](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
   2026.05 – ・ 個人開発
-- **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 光云大学 優秀賞（2位）×2 · [📄 論文](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)** · [📄 論文](https://doi.org/10.1007/s10614-026-11413-9)  
   2023.11 – 2025.03 ・ チーム3名
 - **[韓国語話者のための日本語作文コーチ](https://github.com/fairyofdata/PragmaticsKR2JP)** · *開発中*  
   2026.09 – ・ 個人開発
 - **[クラウドLLMに渡す前に文書を判定する、ローカルの仮名化ゲート](https://github.com/fairyofdata/Prudentia)** · *開発中*  
   2026.09 – ・ 個人開発
-- **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)** · 🏆 韓国貿易協会（KITA）SCIT課程 発表優秀賞（2位）  
+- **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   2025.07 – 2025.09 ・ チーム6名
 - **[日韓の報道を比較し、中立的な記事にまとめる](https://github.com/fairyofdata/Neutralize4KRJP)**  
   2024.10 – 2024.11 ・ 個人開発
-- **[ボイスフィッシング・スミッシング検出](https://github.com/fairyofdata/AntiPhishingNLP)** · 🏆 韓国インターネット振興院（KISA）最優秀賞（1位）  
+- **[ボイスフィッシング・スミッシング検出](https://github.com/fairyofdata/AntiPhishingNLP)**  
   2023 ・ チーム5名
-- **[迂回表現による卑語の検出](https://github.com/fairyofdata/SepticFilterNLP)** · 🏆 Multicampus 最優秀賞（1位）  
+- **[迂回表現による卑語の検出](https://github.com/fairyofdata/SepticFilterNLP)**  
   2022 ・ チーム6名
+
+### その他の進行中の作業
+
+- **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
+  2026.11 – ・ 個人開発 ・ 合成データで端から端まで動く骨格の段階
+- **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**  
+  2026.11 – ・ 個人開発 ・ 公開・非公開リポジトリ14件のCIが利用
 
 ---
 
@@ -73,11 +80,7 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 **受賞**
 
-- 1位 — サイバーセキュリティAI・ビッグデータチャレンジ, 韓国インターネット振興院（KISA） (2023)
-- 1位 — ビッグデータ活用コンテスト, Multicampus (2022)
-- 2位 — SCIT課程 プロジェクト発表会, 韓国貿易協会（KITA） (2025)
-- 2位 — 卒業展示会／産学連携SWプロジェクト展, 光云大学 人工知能融合大学 (2024)
-
----
-
-<sub>このページの数値は、各プロジェクトのリポジトリに基づいています。</sub>
+- 🏆 1位 — サイバーセキュリティAI・ビッグデータチャレンジ, 韓国インターネット振興院（KISA） (2023)
+- 🏆 1位 — ビッグデータ活用コンテスト, Multicampus (2022)
+- 🏆 2位 — SCIT課程 プロジェクト発表会, 韓国貿易協会（KITA） (2025)
+- 🏆 2位 — 卒業展示会／産学連携SWプロジェクト展, 光云大学 人工知能融合大学 (2024)
