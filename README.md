@@ -20,69 +20,24 @@ AI has come close to everyday life. The engineering I pursue is making it someth
 
 ## 🗂️ Projects
 
-### [Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)
+Descriptions, figures and results for each project are on the [portfolio site](https://fairyofdata.web.app/?lang=en).
 
-May 2026 – · Solo  
-
-Japanese speakers learning Korean often cannot hear their own pronunciation errors, because their native perceptual categories filter the sound first. This system measures that gap by comparing Whisper, which has a language model and hears words, with Wav2Vec2-CTC, which has none and hears sound. Scores come from a pure-Python G2P engine that implements Standard Korean pronunciation rules, plus jamo-level alignment. The LLM does not produce scores; it reads the structured results and writes the feedback. An LLM scorer wrote four different IPA transcriptions of the same input, so scoring stays rule-based, and its validity was checked against human ratings of 615 real utterances.
-
-- AUC 0.818 on 615 real L2 utterances (198 speakers)
-- Beats the classic GOP baseline: AUC 0.818 vs 0.606
-- G2P engine: 96.0% on learner vocabulary drawn without the engine in view
-
-`ASR` `G2P` `Evaluation` `Gemini` · [View the web app's result screen](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)
-
-### [LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)
-
-Nov 2023 – Mar 2025 · Team of 3  
-🏆 Excellence Award (2nd), Kwangwoon Univ. industry–academia SW exhibition  
-🏆 Excellence Award (2nd), 2024 graduation exhibition  
-
-Investors who want ESG exposure face more corporate news than they can read. This project scores Korean corporate news with KoELECTRA models fine-tuned per task and feeds the result into the Black-Litterman model as an investor view. TextRank extractive summarisation reduces API token usage. I led the team as PM and handled preprocessing, the NLP models and the optimiser. The research was published as a co-authored paper (2nd author) in Computational Economics (Springer, 2026).
-
-- 68 KOSPI-listed companies, ~1.38M news articles
-- Cut OpenAI API token usage by ~65% via TextRank pre-summarisation
-
-|   | Sharpe | Max drawdown |
-|---|---|---|
-| KOSPI | 0.190 | 0.357 |
-| ESG ETF | 0.251 | 0.352 |
-| Equal-weighted | 0.323 | 0.362 |
-| **PortfolioOpt4ESG (τ = 0.5)** | **0.499** | **0.187** |
-
-`NLP` `KoELECTRA` `Black-Litterman` `PM` · [View the paper (Computational Economics, Springer)](https://doi.org/10.1007/s10614-026-11413-9)
-
-### More
-
+- **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · [View the web app's result screen](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+  May 2026 – · Solo
+- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)** · 🏆 Excellence Award (2nd), Kwangwoon Univ. industry–academia SW exhibition · 🏆 Excellence Award (2nd), 2024 graduation exhibition · [View the paper (Computational Economics, Springer)](https://doi.org/10.1007/s10614-026-11413-9)  
+  Nov 2023 – Mar 2025 · Team of 3
 - **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)** · *In progress*  
-  Sep 2026 – · Solo  
-  An LLM tags only the span and type of errors in my Japanese against a fixed taxonomy; code does quote matching, untagged-edit detection, a majority vote over three gradings and the counting. Experiments showed prompt rules were not reliably followed, so they moved into code checks.  
-  `LLM-as-annotator` `Structured Outputs` `Streamlit`
-
+  Sep 2026 – · Solo
 - **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)** · *In progress*  
-  Sep 2026 – · Solo  
-  Finds sensitive items with rules, a human-confirmed glossary and a local LLM in turn, then decides whether a document is sent pseudonymized or handled only locally. Built for documents mixing Korean, Japanese and English. Measured on synthetic data, masking the names left the content about as readable as the original, so documents whose content itself is sensitive are routed to local-only handling.  
-  `Local LLM` `MCP` `Pseudonymization`
-
+  Sep 2026 – · Solo
 - **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)** · 🏆 2nd place, KITA SCIT course presentation  
-  Jul – Sep 2025 · Team of 6  
-  Transcribes a spoken line of half-remembered lyrics with Whisper and finds the song across three FAISS indices (lyrics, songs, summaries); GPT then writes the playlist title and description from the songs' summaries and tags. In the URFIT team project I led the voice-and-music matching part and handled retrieval, generation and their integration.  
-  `Whisper` `FAISS` `RAG` `FastAPI` `Spotify API` `Part lead`
-
+  Jul – Sep 2025 · Team of 6
 - **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**  
-  Oct – Nov 2024 · Solo  
-  Pairs Japanese and Korean articles on one event, compares them as structured English summaries, and writes one article separating shared facts from differences. Output schema validated with Pydantic.  
-  `Structured Outputs` `Pydantic`
-
+  Oct – Nov 2024 · Solo
 - **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)** · 🏆 Grand Prize (1st), Korea Internet & Security Agency (KISA)  
-  2023 · Team of 5  
-  Smishing detection with a KoBERT, KoELECTRA and Att-BiLSTM ensemble (voice phishing is a separate demo). My part: the Att-BiLSTM design, the soft-voting strategy, SMOTE and the inference module, led from proposal through implementation (some details jointly with the team).  
-  `Ensemble` `SMOTE`
-
+  2023 · Team of 5
 - **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)** · 🏆 Multicampus Grand Prize (1st)  
-  2022 · Team of 6  
-  Detects disguised profanity such as 미1친 or ㅁㅊ at the jamo level. My part: crawling, MySQL schema design, ingestion and Django integration.  
-  `Crawling` `MySQL` `Django`
+  2022 · Team of 6
 
 ---
 
