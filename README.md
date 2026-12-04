@@ -24,35 +24,22 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 ### Completed
 
-- 2026 · **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)**  
-  Uses the gap between Whisper and Wav2Vec2 to point out, phoneme by phoneme, the errors learners cannot hear themselves.
-- 2024 · **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
-  Feeds ESG scores built from 1.38M news articles and the user's values into a Black-Litterman model to build a portfolio.
-- 2025 · **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
-  Say a line you remember and it finds the song, then writes a playlist title and description.
-- 2024 · **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**  
-  Compares Korean and Japanese articles on the same story and synthesises one article that separates shared facts from differing emphasis.
-- 2023 · **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)**  
-  Classifies smishing messages with a KoBERT, KoELECTRA and Att-BiLSTM ensemble.
-- 2022 · **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)**  
-  Catches profanity hidden by split letters or inserted symbols, at the jamo level.
+- 2026 · **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)**
+- 2024 · **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**
+- 2025 · **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**
+- 2024 · **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**
+- 2023 · **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)**
+- 2022 · **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)**
 
 ### In progress
 
-- **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)**  
-  A writing coach where the LLM only tags where and what the errors are; checking, scoring and tallying are done in code.
-- **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)**  
-  A local model first decides whether a document goes out pseudonymised or stays local only.
-- **[A local speech synthesis and recognition server that agents call as tools](https://github.com/fairyofdata/Harmonia)**  
-  Three TTS engines and Whisper STT over OpenAI-compatible HTTP and MCP, with no cloud calls.
-- **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
-  Workflows and a hygiene check shared by the CI of 14 public and private repositories.
-- **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
-  Compares how much, and how, news outlets outside Korea and Japan cover the same stories.
-- **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**  
-  Designed to learn chart generation from one person's play and edits, without external charts.
-- **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**  
-  Adapts lyrics between Japanese and Korean while keeping the sound of the original.
+- **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)**
+- **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)**
+- **[A local speech synthesis and recognition server that agents call as tools](https://github.com/fairyofdata/Harmonia)**
+- **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**
+- **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**
+- **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**
+- **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**
 
 ---
 

@@ -24,35 +24,22 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 ### 完了
 
-- 2026 · **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)**  
-  WhisperとWav2Vec2の認識の差から、学習者が自分では聞き取れない発音の誤りを音素単位で示します。
-- 2024 · **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
-  ニュース138万件から算出したESGスコアと利用者の価値観をBlack-Littermanモデルに反映し、ポートフォリオを組みます。
-- 2025 · **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
-  覚えている歌詞を一節口にすると曲を探し、プレイリストのタイトルと説明を作ります。
-- 2024 · **[日韓の報道を比較し、中立的な記事にまとめる](https://github.com/fairyofdata/Neutralize4KRJP)**  
-  同じ出来事を扱った日韓の記事を比べ、共通の事実と強調点の違いを分けた一本の記事にまとめます。
-- 2023 · **[ボイスフィッシング・スミッシング検出](https://github.com/fairyofdata/AntiPhishingNLP)**  
-  KoBERT・KoELECTRA・Att-BiLSTMのアンサンブルでスミッシングを判別します。
-- 2022 · **[迂回表現による卑語の検出](https://github.com/fairyofdata/SepticFilterNLP)**  
-  文字の分解や記号の挿入で隠した卑語を、字母単位で検出します。
+- 2026 · **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)**
+- 2024 · **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)**
+- 2025 · **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)**
+- 2024 · **[日韓の報道を比較し、中立的な記事にまとめる](https://github.com/fairyofdata/Neutralize4KRJP)**
+- 2023 · **[ボイスフィッシング・スミッシング検出](https://github.com/fairyofdata/AntiPhishingNLP)**
+- 2022 · **[迂回表現による卑語の検出](https://github.com/fairyofdata/SepticFilterNLP)**
 
 ### 進行中
 
-- **[韓国語話者のための日本語作文コーチ](https://github.com/fairyofdata/PragmaticsKR2JP)**  
-  LLMは誤りの位置と種類だけを付け、原文照合・採点・集計はコードが担う作文コーチです。
-- **[クラウドLLMに渡す前に文書を判定する、ローカルの仮名化ゲート](https://github.com/fairyofdata/Prudentia)**  
-  文書を仮名化して送るか、ローカルだけで扱うかを、ローカルモデルが先に判定します。
-- **[エージェントがツールとして呼ぶ、ローカルの音声合成・認識サーバー](https://github.com/fairyofdata/Harmonia)**  
-  TTS 3種とWhisper STTを、クラウド呼び出しなしでOpenAI互換HTTP・MCPとして提供します。
-- **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**  
-  公開・非公開リポジトリ14件のCIが共通で使うワークフローと衛生チェックです。
-- **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
-  日韓以外の各国の報道が、同じ出来事をどれだけ、どう扱うかを比べます。
-- **[譜面生成を、オーディオ特徴量系列を条件とするトークン生成として扱うリズムゲーム](https://github.com/fairyofdata/RhythmNN)**  
-  外部の譜面なしに、一人のプレイと修正だけで譜面生成を学習するよう設計しました。
-- **[音を保つ日本語↔韓国語の歌詞翻案ツール](https://github.com/fairyofdata/Lyrics4JPKR)**  
-  原曲の歌詞の響きを保ちながら、日本語と韓国語の間で翻案します。
+- **[韓国語話者のための日本語作文コーチ](https://github.com/fairyofdata/PragmaticsKR2JP)**
+- **[クラウドLLMに渡す前に文書を判定する、ローカルの仮名化ゲート](https://github.com/fairyofdata/Prudentia)**
+- **[エージェントがツールとして呼ぶ、ローカルの音声合成・認識サーバー](https://github.com/fairyofdata/Harmonia)**
+- **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**
+- **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**
+- **[譜面生成を、オーディオ特徴量系列を条件とするトークン生成として扱うリズムゲーム](https://github.com/fairyofdata/RhythmNN)**
+- **[音を保つ日本語↔韓国語の歌詞翻案ツール](https://github.com/fairyofdata/Lyrics4JPKR)**
 
 ---
 
