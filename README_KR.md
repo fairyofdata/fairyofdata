@@ -24,35 +24,35 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 ### 완료
 
-- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · *개선 중*  
-  2026.05 – · 개인 개발
-- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
-  2023.11 – 2025.03 · 3인 팀
-- **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
-  2025.07 – 2025.09 · 6인 팀
-- **[일본·한국 보도를 비교해 중립적인 기사로 정리](https://github.com/fairyofdata/Neutralize4KRJP)**  
-  2024.10 – 2024.11 · 개인 개발
-- **[보이스피싱·스미싱 탐지](https://github.com/fairyofdata/AntiPhishingNLP)**  
-  2023 · 5인 팀
-- **[우회 비속어 탐지](https://github.com/fairyofdata/SepticFilterNLP)**  
-  2022 · 6인 팀
+- 2026 · **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)**  
+  Whisper와 Wav2Vec2의 인식 차이로, 스스로 듣지 못하는 발음 오류를 음소 단위로 짚습니다.
+- 2023 – 2025 · **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
+  뉴스 138만 건으로 매긴 ESG 점수와 사용자의 가치관을 Black-Litterman 모델에 반영해 포트폴리오를 구성합니다.
+- 2025 · **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
+  기억나는 가사 한 소절을 말하면 곡을 찾고, 플레이리스트 제목과 설명을 만들어 줍니다.
+- 2024 · **[일본·한국 보도를 비교해 중립적인 기사로 정리](https://github.com/fairyofdata/Neutralize4KRJP)**  
+  같은 사안을 다룬 한·일 기사를 비교해, 공통 사실과 강조점의 차이를 나눈 기사 한 편으로 합성합니다.
+- 2023 · **[보이스피싱·스미싱 탐지](https://github.com/fairyofdata/AntiPhishingNLP)**  
+  KoBERT·KoELECTRA·Att-BiLSTM 앙상블로 스미싱 문자를 판별합니다.
+- 2022 · **[우회 비속어 탐지](https://github.com/fairyofdata/SepticFilterNLP)**  
+  글자 분리나 기호 삽입으로 숨긴 욕설을 자모 단위로 잡아냅니다.
 
 ### 진행 중
 
-- **[한국어 화자를 위한 일본어 작문 코치](https://github.com/fairyofdata/PragmaticsKR2JP)**  
-  2026.09 – · 개인 개발
-- **[클라우드 LLM에 넘기기 전에 문서를 판정하는 로컬 가명화 관문](https://github.com/fairyofdata/Prudentia)**  
-  2026.09 – · 개인 개발
-- **[에이전트가 도구로 부르는 로컬 음성 합성·인식 서버](https://github.com/fairyofdata/Harmonia)**  
-  2026.10 – · 개인 개발
-- **[레포 공용 CI 워크플로와 공개 저장소 위생 검사](https://github.com/fairyofdata/Concordia)**  
-  2026.11 – · 개인 개발
-- **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
-  2026.11 – · 개인 개발
-- **[채보 생성을 오디오 특징 시퀀스 조건의 토큰 생성으로 다루는 리듬게임](https://github.com/fairyofdata/RhythmNN)**  
-  2026.10 – · 개인 개발
-- **[소리를 지키는 일본어↔한국어 가사 번안 도구](https://github.com/fairyofdata/Lyrics4JPKR)**  
-  2026.11 – · 개인 개발
+- 2026 · **[한국어 화자를 위한 일본어 작문 코치](https://github.com/fairyofdata/PragmaticsKR2JP)**  
+  LLM은 오류의 위치와 유형만 붙이고, 원문 대조·채점·집계는 코드가 맡는 작문 코치입니다.
+- 2026 · **[클라우드 LLM에 넘기기 전에 문서를 판정하는 로컬 가명화 관문](https://github.com/fairyofdata/Prudentia)**  
+  문서를 가명화해 보낼지, 로컬에서만 다룰지를 로컬 모델이 먼저 판정합니다.
+- 2026 · **[에이전트가 도구로 부르는 로컬 음성 합성·인식 서버](https://github.com/fairyofdata/Harmonia)**  
+  TTS 3종과 Whisper STT를 클라우드 호출 없이 OpenAI 호환 HTTP·MCP로 제공합니다.
+- 2026 · **[레포 공용 CI 워크플로와 공개 저장소 위생 검사](https://github.com/fairyofdata/Concordia)**  
+  공개·비공개 레포 14곳의 CI가 함께 쓰는 워크플로와 위생 검사입니다.
+- 2026 · **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**  
+  한·일 밖의 세계 각국 보도가 같은 사안을 얼마나, 어떻게 다루는지 비교합니다.
+- 2026 · **[채보 생성을 오디오 특징 시퀀스 조건의 토큰 생성으로 다루는 리듬게임](https://github.com/fairyofdata/RhythmNN)**  
+  외부 채보 없이, 한 사람의 플레이와 수정만으로 채보 생성을 학습하도록 설계했습니다.
+- 2026 · **[소리를 지키는 일본어↔한국어 가사 번안 도구](https://github.com/fairyofdata/Lyrics4JPKR)**  
+  원곡 가사의 소리를 살리면서 일본어와 한국어 사이를 번안합니다.
 
 ---
 
@@ -72,13 +72,18 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 ---
 
-## 📚 학력·수상·자격
+## 📚 학력·논문·수상·자격
 
 **학력**
 
 - [광운대학교](https://ic.kw.ac.kr:501/program/process.php) — 데이터사이언스 전공 공학사 (부전공: 국제무역) (2019 – 2026)
 - [성신여자대학교](https://m.dhnews.co.kr/news/view/1065594826213812) — 비학위 과정 ─ 인공지능 (2024)
 - [한국외국어대학교](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — 비학위 과정 ─ 자연어처리 (2023)
+
+**논문**
+
+- [LLM 기반 ESG 포트폴리오 최적화](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
+- [일본어 화자의 한국어 발음 평가: 두 음성 인식 모델의 차이와 규칙 기반 G2P (가제)](https://github.com/fairyofdata/PhonemeJP2KR) — 준비 중
 
 **수료·자격**
 

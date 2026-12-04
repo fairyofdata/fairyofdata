@@ -24,35 +24,35 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 ### Completed
 
-- **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · *Being improved*  
-  May 2026 – · Solo
-- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
-  Nov 2023 – Mar 2025 · Team of 3
-- **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
-  Jul – Sep 2025 · Team of 6
-- **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**  
-  Oct – Nov 2024 · Solo
-- **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)**  
-  2023 · Team of 5
-- **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)**  
-  2022 · Team of 6
+- 2026 · **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)**  
+  Uses the gap between Whisper and Wav2Vec2 to point out, phoneme by phoneme, the errors learners cannot hear themselves.
+- 2023 – 2025 · **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
+  Feeds ESG scores built from 1.38M news articles and the user's values into a Black-Litterman model to build a portfolio.
+- 2025 · **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
+  Say a line you remember and it finds the song, then writes a playlist title and description.
+- 2024 · **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**  
+  Compares Korean and Japanese articles on the same story and synthesises one article that separates shared facts from differing emphasis.
+- 2023 · **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)**  
+  Classifies smishing messages with a KoBERT, KoELECTRA and Att-BiLSTM ensemble.
+- 2022 · **[Evasive profanity detection](https://github.com/fairyofdata/SepticFilterNLP)**  
+  Catches profanity hidden by split letters or inserted symbols, at the jamo level.
 
 ### In progress
 
-- **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)**  
-  Sep 2026 – · Solo
-- **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)**  
-  Sep 2026 – · Solo
-- **[A local speech synthesis and recognition server that agents call as tools](https://github.com/fairyofdata/Harmonia)**  
-  Oct 2026 – · Solo
-- **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
-  Nov 2026 – · Solo
-- **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
-  Nov 2026 – · Solo
-- **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**  
-  Oct 2026 – · Solo
-- **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**  
-  Nov 2026 – · Solo
+- 2026 · **[A Japanese writing coach for Korean speakers](https://github.com/fairyofdata/PragmaticsKR2JP)**  
+  A writing coach where the LLM only tags where and what the errors are; checking, scoring and tallying are done in code.
+- 2026 · **[A local pseudonymization gate that rules on documents before they reach a cloud LLM](https://github.com/fairyofdata/Prudentia)**  
+  A local model first decides whether a document goes out pseudonymised or stays local only.
+- 2026 · **[A local speech synthesis and recognition server that agents call as tools](https://github.com/fairyofdata/Harmonia)**  
+  Three TTS engines and Whisper STT over OpenAI-compatible HTTP and MCP, with no cloud calls.
+- 2026 · **[Shared CI workflows and a hygiene check for public repositories](https://github.com/fairyofdata/Concordia)**  
+  Workflows and a hygiene check shared by the CI of 14 public and private repositories.
+- 2026 · **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**  
+  Compares how much, and how, news outlets outside Korea and Japan cover the same stories.
+- 2026 · **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**  
+  Designed to learn chart generation from one person's play and edits, without external charts.
+- 2026 · **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**  
+  Adapts lyrics between Japanese and Korean while keeping the sound of the original.
 
 ---
 
@@ -72,13 +72,18 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 ---
 
-## 📚 Education & awards
+## 📚 Education, publications & awards
 
 **Education**
 
 - [Kwangwoon University](https://ic.kw.ac.kr:501/program/process.php) — Bachelor's degree, Data Science (minor: Korea–Japan International Trade) (2019 – 2026)
 - [Sungshin Women's University](https://m.dhnews.co.kr/news/view/1065594826213812) — Non-degree — Artificial Intelligence (2024)
 - [Hankuk University of Foreign Studies](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — Non-degree — Natural Language Processing (2023)
+
+**Publications**
+
+- [LLM-driven ESG portfolio optimisation](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
+- [Korean pronunciation assessment for Japanese speakers using the gap between two speech recognisers and rule-based G2P (working title)](https://github.com/fairyofdata/PhonemeJP2KR) — In preparation
 
 **Certifications**
 
