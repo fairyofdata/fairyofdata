@@ -26,7 +26,7 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 - 2026 · **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)**  
   WhisperとWav2Vec2の認識の差から、学習者が自分では聞き取れない発音の誤りを音素単位で示します。
-- 2023 – 2025 · **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
+- 2024 · **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
   ニュース138万件から算出したESGスコアと利用者の価値観をBlack-Littermanモデルに反映し、ポートフォリオを組みます。
 - 2025 · **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   覚えている歌詞を一節口にすると曲を探し、プレイリストのタイトルと説明を作ります。
@@ -39,19 +39,19 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 ### 進行中
 
-- 2026 · **[韓国語話者のための日本語作文コーチ](https://github.com/fairyofdata/PragmaticsKR2JP)**  
+- **[韓国語話者のための日本語作文コーチ](https://github.com/fairyofdata/PragmaticsKR2JP)**  
   LLMは誤りの位置と種類だけを付け、原文照合・採点・集計はコードが担う作文コーチです。
-- 2026 · **[クラウドLLMに渡す前に文書を判定する、ローカルの仮名化ゲート](https://github.com/fairyofdata/Prudentia)**  
+- **[クラウドLLMに渡す前に文書を判定する、ローカルの仮名化ゲート](https://github.com/fairyofdata/Prudentia)**  
   文書を仮名化して送るか、ローカルだけで扱うかを、ローカルモデルが先に判定します。
-- 2026 · **[エージェントがツールとして呼ぶ、ローカルの音声合成・認識サーバー](https://github.com/fairyofdata/Harmonia)**  
+- **[エージェントがツールとして呼ぶ、ローカルの音声合成・認識サーバー](https://github.com/fairyofdata/Harmonia)**  
   TTS 3種とWhisper STTを、クラウド呼び出しなしでOpenAI互換HTTP・MCPとして提供します。
-- 2026 · **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**  
+- **[リポジトリ共通のCIワークフローと公開リポジトリの衛生チェック](https://github.com/fairyofdata/Concordia)**  
   公開・非公開リポジトリ14件のCIが共通で使うワークフローと衛生チェックです。
-- 2026 · **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
+- **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**  
   日韓以外の各国の報道が、同じ出来事をどれだけ、どう扱うかを比べます。
-- 2026 · **[譜面生成を、オーディオ特徴量系列を条件とするトークン生成として扱うリズムゲーム](https://github.com/fairyofdata/RhythmNN)**  
+- **[譜面生成を、オーディオ特徴量系列を条件とするトークン生成として扱うリズムゲーム](https://github.com/fairyofdata/RhythmNN)**  
   外部の譜面なしに、一人のプレイと修正だけで譜面生成を学習するよう設計しました。
-- 2026 · **[音を保つ日本語↔韓国語の歌詞翻案ツール](https://github.com/fairyofdata/Lyrics4JPKR)**  
+- **[音を保つ日本語↔韓国語の歌詞翻案ツール](https://github.com/fairyofdata/Lyrics4JPKR)**  
   原曲の歌詞の響きを保ちながら、日本語と韓国語の間で翻案します。
 
 ---
