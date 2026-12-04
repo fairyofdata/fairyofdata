@@ -24,9 +24,9 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 ### Completed
 
-- **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · *Being improved* · [🖼️ Result screen](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+- **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)** · *Being improved*  
   May 2026 – · Solo
-- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)** · [📄 Paper](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
   Nov 2023 – Mar 2025 · Team of 3
 - **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   Jul – Sep 2025 · Team of 6

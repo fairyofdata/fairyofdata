@@ -24,9 +24,9 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 ### 완료
 
-- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · *개선 중* · [🖼️ 결과 화면](https://raw.githubusercontent.com/fairyofdata/PhonemeJP2KR/main/docs/assets/demo_phoneme_diff.png)  
+- **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)** · *개선 중*  
   2026.05 – · 개인 개발
-- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)** · [📄 논문](https://doi.org/10.1007/s10614-026-11413-9)  
+- **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)**  
   2023.11 – 2025.03 · 3인 팀
 - **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**  
   2025.07 – 2025.09 · 6인 팀
