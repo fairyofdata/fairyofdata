@@ -1,4 +1,4 @@
-<!-- 원본: README_KR.md (한국어판이 원본, 영·일은 번역) · 문안은 포트폴리오 사이트와 같다(사이트 data.json에서 생성) · 동기화: 2026-12-03 -->
+<!-- 원본: README_KR.md (한국어판이 원본, 영·일은 번역) -->
 
 # 안녕하세요! 👋
 
@@ -25,7 +25,7 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 ### 완료
 
 - 2026 · **[일본어 화자를 위한 한국어 발음 코칭](https://github.com/fairyofdata/PhonemeJP2KR)**
-- 2024 · **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)**
+- 2025 · **[LLM 기반 ESG 포트폴리오 최적화](https://github.com/fairyofdata/PortfolioOpt4ESG)**
 - 2025 · **[음성으로 찾는 J-POP 검색과 플레이리스트 생성](https://github.com/fairyofdata/RAGSTT4Lyrics)**
 - 2024 · **[일본·한국 보도를 비교해 중립적인 기사로 정리](https://github.com/fairyofdata/Neutralize4KRJP)**
 - 2023 · **[보이스피싱·스미싱 탐지](https://github.com/fairyofdata/AntiPhishingNLP)**
@@ -40,6 +40,13 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 - **[한일 언론 바깥의 세계 보도 지형 — 노출 격차·프레이밍 대조](https://github.com/fairyofdata/Beyond4KRJP)**
 - **[채보 생성을 오디오 특징 시퀀스 조건의 토큰 생성으로 다루는 리듬게임](https://github.com/fairyofdata/RhythmNN)**
 - **[소리를 지키는 일본어↔한국어 가사 번안 도구](https://github.com/fairyofdata/Lyrics4JPKR)**
+
+---
+
+## 📄 논문
+
+- [LLM 기반 ESG 포트폴리오 최적화](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
+- [일본어 화자의 한국어 발음 평가: 두 음성 인식 모델의 차이와 규칙 기반 G2P (가제)](https://github.com/fairyofdata/PhonemeJP2KR) — 준비 중
 
 ---
 
@@ -59,18 +66,13 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 
 ---
 
-## 📚 학력·논문·수상·자격
+## 📚 학력·자격·수상
 
 **학력**
 
 - [광운대학교](https://ic.kw.ac.kr:501/program/process.php) — 데이터사이언스 전공 공학사 (부전공: 국제무역) (2019 – 2026)
 - [성신여자대학교](https://m.dhnews.co.kr/news/view/1065594826213812) — 비학위 과정 ─ 인공지능 (2024)
 - [한국외국어대학교](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — 비학위 과정 ─ 자연어처리 (2023)
-
-**논문**
-
-- [LLM 기반 ESG 포트폴리오 최적화](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
-- [일본어 화자의 한국어 발음 평가: 두 음성 인식 모델의 차이와 규칙 기반 G2P (가제)](https://github.com/fairyofdata/PhonemeJP2KR) — 준비 중
 
 **수료·자격**
 
@@ -83,4 +85,5 @@ LLM을 서비스에 활용할 때는 먼저 목적에 맞는 출력이 얼마나
 - 🏆 1위 — 사이버보안 AI·빅데이터 챌린지, 한국인터넷진흥원(KISA) (2023)
 - 🏆 1위 — 빅데이터 활용 공모전, Multicampus (2022)
 - 🏆 2위 — SCIT 과정 프로젝트 발표회, 한국무역협회(KITA) (2025)
-- 🏆 2위 — 졸업 전시회 / 산학협력 SW 프로젝트 발표회, 광운대학교 인공지능융합대학 (2024)
+- 🏆 2위 — 산학협력 SW 프로젝트 발표회, 광운대학교 인공지능융합대학 (2024)
+- 🏆 2위 — 졸업 전시회, 광운대학교 인공지능융합대학 (2024)

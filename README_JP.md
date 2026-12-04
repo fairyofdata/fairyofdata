@@ -1,4 +1,4 @@
-<!-- 原本: README_KR.md（韓国語版が原本、英語・日本語は翻訳）· 文面はポートフォリオサイトと同じ（サイトの data.json から生成）· 同期: 2026-12-03 -->
+<!-- 原本: README_KR.md（韓国語版が原本、英語・日本語は翻訳） -->
 
 # こんにちは！ 👋
 
@@ -25,7 +25,7 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 ### 完了
 
 - 2026 · **[日本語話者のための韓国語発音コーチング](https://github.com/fairyofdata/PhonemeJP2KR)**
-- 2024 · **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)**
+- 2025 · **[LLMによるESGポートフォリオ最適化](https://github.com/fairyofdata/PortfolioOpt4ESG)**
 - 2025 · **[音声によるJ-POP検索とプレイリスト生成](https://github.com/fairyofdata/RAGSTT4Lyrics)**
 - 2024 · **[日韓の報道を比較し、中立的な記事にまとめる](https://github.com/fairyofdata/Neutralize4KRJP)**
 - 2023 · **[ボイスフィッシング・スミッシング検出](https://github.com/fairyofdata/AntiPhishingNLP)**
@@ -40,6 +40,13 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 - **[日韓メディアの外にある世界の報道地形 — 露出の差とフレーミングの比較](https://github.com/fairyofdata/Beyond4KRJP)**
 - **[譜面生成を、オーディオ特徴量系列を条件とするトークン生成として扱うリズムゲーム](https://github.com/fairyofdata/RhythmNN)**
 - **[音を保つ日本語↔韓国語の歌詞翻案ツール](https://github.com/fairyofdata/Lyrics4JPKR)**
+
+---
+
+## 📄 論文
+
+- [LLMによるESGポートフォリオ最適化](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
+- [日本語話者の韓国語発音評価：2つの音声認識モデルの差と規則ベースG2P（仮題）](https://github.com/fairyofdata/PhonemeJP2KR) — 準備中
 
 ---
 
@@ -59,18 +66,13 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 
 ---
 
-## 📚 学歴・論文・受賞・資格
+## 📚 学歴・資格・受賞
 
 **学歴**
 
 - [光云大学](https://ic.kw.ac.kr:501/program/process.php) — データサイエンス専攻・工学士（副専攻：国際貿易） (2019 – 2026)
 - [誠信女子大学](https://m.dhnews.co.kr/news/view/1065594826213812) — 非学位課程 ─ 人工知能 (2024)
 - [韓国外国語大学](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — 非学位課程 ─ 自然言語処理 (2023)
-
-**論文**
-
-- [LLMによるESGポートフォリオ最適化](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
-- [日本語話者の韓国語発音評価：2つの音声認識モデルの差と規則ベースG2P（仮題）](https://github.com/fairyofdata/PhonemeJP2KR) — 準備中
 
 **修了・資格**
 
@@ -83,4 +85,5 @@ LLMをサービスに活用するときは、まず目的に合った出力が�
 - 🏆 1位 — サイバーセキュリティAI・ビッグデータチャレンジ, 韓国インターネット振興院（KISA） (2023)
 - 🏆 1位 — ビッグデータ活用コンテスト, Multicampus (2022)
 - 🏆 2位 — SCIT課程 プロジェクト発表会, 韓国貿易協会（KITA） (2025)
-- 🏆 2位 — 卒業展示会／産学連携SWプロジェクト展, 光云大学 人工知能融合大学 (2024)
+- 🏆 2位 — 産学連携SWプロジェクト展, 光云大学 人工知能融合大学 (2024)
+- 🏆 2位 — 卒業展示会, 光云大学 人工知能融合大学 (2024)

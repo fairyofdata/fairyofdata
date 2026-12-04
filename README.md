@@ -1,4 +1,4 @@
-<!-- Source: README_KR.md (Korean is the source; English and Japanese are translations) · text matches the portfolio site (generated from its data.json) · synced 2026-12-03 -->
+<!-- Source: README_KR.md (Korean is the source; English and Japanese are translations) -->
 
 # Hi there! 👋
 
@@ -25,7 +25,7 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 ### Completed
 
 - 2026 · **[Korean pronunciation coaching for Japanese speakers](https://github.com/fairyofdata/PhonemeJP2KR)**
-- 2024 · **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**
+- 2025 · **[LLM-driven ESG portfolio optimisation](https://github.com/fairyofdata/PortfolioOpt4ESG)**
 - 2025 · **[Speech-driven J-POP search and playlist generation](https://github.com/fairyofdata/RAGSTT4Lyrics)**
 - 2024 · **[Neutral article synthesis from Japanese and Korean media](https://github.com/fairyofdata/Neutralize4KRJP)**
 - 2023 · **[Voice phishing and smishing detection](https://github.com/fairyofdata/AntiPhishingNLP)**
@@ -40,6 +40,13 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 - **[World coverage beyond Korean and Japanese media — exposure gaps and framing comparison](https://github.com/fairyofdata/Beyond4KRJP)**
 - **[A rhythm game that treats chart generation as token generation conditioned on audio feature sequences](https://github.com/fairyofdata/RhythmNN)**
 - **[A Japanese↔Korean lyric adaptation tool that keeps the sound](https://github.com/fairyofdata/Lyrics4JPKR)**
+
+---
+
+## 📄 Publications
+
+- [LLM-driven ESG portfolio optimisation](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
+- [Korean pronunciation assessment for Japanese speakers using the gap between two speech recognisers and rule-based G2P (working title)](https://github.com/fairyofdata/PhonemeJP2KR) — In preparation
 
 ---
 
@@ -59,18 +66,13 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 
 ---
 
-## 📚 Education, publications & awards
+## 📚 Education, certifications & awards
 
 **Education**
 
 - [Kwangwoon University](https://ic.kw.ac.kr:501/program/process.php) — Bachelor's degree, Data Science (minor: Korea–Japan International Trade) (2019 – 2026)
 - [Sungshin Women's University](https://m.dhnews.co.kr/news/view/1065594826213812) — Non-degree — Artificial Intelligence (2024)
 - [Hankuk University of Foreign Studies](https://ime.hufs.ac.kr/bbs/ime/509/71087/artclView.do) — Non-degree — Natural Language Processing (2023)
-
-**Publications**
-
-- [LLM-driven ESG portfolio optimisation](https://doi.org/10.1007/s10614-026-11413-9) — Computational Economics, Springer (2026)
-- [Korean pronunciation assessment for Japanese speakers using the gap between two speech recognisers and rule-based G2P (working title)](https://github.com/fairyofdata/PhonemeJP2KR) — In preparation
 
 **Certifications**
 
@@ -83,4 +85,5 @@ Descriptions, figures and results for each project are on the [portfolio site](h
 - 🏆 1st — Cybersecurity AI·Big Data Challenge, Korea Internet & Security Agency (KISA) (2023)
 - 🏆 1st — Big Data Problem-Solving Competition, Multicampus (2022)
 - 🏆 2nd — SCIT Programme Project Presentation, Korea International Trade Association (KITA) (2025)
-- 🏆 2nd — Graduation Exhibition / Industry-Academic SW Project Exhibition, College of AI Convergence, Kwangwoon University (2024)
+- 🏆 2nd — Industry-Academic SW Project Exhibition, College of AI Convergence, Kwangwoon University (2024)
+- 🏆 2nd — Graduation Exhibition, College of AI Convergence, Kwangwoon University (2024)
